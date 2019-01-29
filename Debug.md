@@ -1,14 +1,16 @@
 # How to Debug
 
-## Using PhpStorm:
+## Debug Api:
 
-1. Configure Debug ![Debug](./images/php-debug.jpg)
-2. Configure Servers
-    1. Api UI ![Api UI](./images/php-servers-api-ui.jpg)
-    2. Api ![Api UI](./images/php-servers-api.jpg)
-    3. Worker ![Api UI](./images/php-servers-worker.jpg)
-3. Set breakpoints and start listening 
-    1. UI ![UI](./images/breakpoint-ui.jpg)
-    2. Console ![Console](./images/breakpoint-console.jpg)
+1. Apply this [patch](./resources/debug.patch)
+2. Update configuration ![Configuration](./images/debug/api/1.png)
+3. Set mapping
+    1. Subject ![Subject](./images/debug/api/2.png)
+    2. Vendor ![Vendor](./images/debug/api/3.png)
+3. Set breakpoints and start listening ![Breakpoint](./images/debug/api/4.png)
 
-Then you can able to debug this project.
+Then you can able to debug the api.
+
+## Debug worker:
+
+TBD
