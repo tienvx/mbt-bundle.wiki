@@ -1,6 +1,4 @@
-# How to Debug
-
-## Debug Api:
+## Debug Api
 
 1. Apply this [patch](./resources/debug.patch)
 2. Update configuration ![Configuration](./images/debug/api/1.png)
@@ -11,6 +9,6 @@
 
 Then you can able to debug the api.
 
-## Debug worker:
+## Debug worker
 
 TBD
