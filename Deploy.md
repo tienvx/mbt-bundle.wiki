@@ -10,6 +10,10 @@ $ docker service scale mbt_worker=4
 
 Note: The stack is not working as expected because of invalid mount config and links in worker-node.
 
+These links may help to fix invalid mount config:
+* https://blog.dahanne.net/2017/11/20/docker-swarm-and-nfs-volumes/
+* https://www.reddit.com/r/docker/comments/7p069n/docker_swarm_remote_volumes_best_practices/
+
 Useful commands:
 ```
 $ docker stack ls
