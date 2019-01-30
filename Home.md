@@ -1,5 +1,5 @@
 # MBT Bundle Documentation
 
-1. [Debug](./Debug.md)
-2. [Best Practices](./Best-Practices.md)
-3. [Deploy](./Deploy.md)
+1. [Beginner](./Beginner.md)
+2. [Intermediate](./Intermediate.md)
+3. [Advanced](./Advanced.md)
