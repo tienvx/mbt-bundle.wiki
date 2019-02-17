@@ -5,3 +5,4 @@ For people who want to write your own models
 3. [Debug](Debug)
 4. [Weight and Probability](Weight-Probability)
 5. [Workflow and State Machine](Workflow-State-Machine)
+6. [Default Users](Default-Users)

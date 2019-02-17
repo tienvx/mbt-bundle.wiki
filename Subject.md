@@ -2,7 +2,7 @@ A subject will help model interact with the system under test
 
 To create a subject for a new model, run this command
 ```
-$ ./bin/console make:subject pull_request PullRequest
+$ docker exec -it mbt-examples_api_1 bin/console make:subject pull_request PullRequest
 ```
 
 Here are some useful tips:
