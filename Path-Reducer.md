@@ -1,6 +1,6 @@
 A path reducer will help reducing the reproduce steps of the bug.
 
-Currently there are 4 built-in path reducers:
+Currently there are 3 built-in path reducers:
 
 1. Binary: divide the reproduce steps into 2, 4, 8 parts and so on
 2. Loop: look for the same places in the reproduce steps and remove all transitions between them
