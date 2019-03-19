@@ -3,7 +3,7 @@
 To test a model (or a business logic), all you need to do is create a task.
 To create a task, we need to provide these information:
 
-![create task](./images/getting-started/2.png)
+![create task](./images/getting-started/tasks.png)
 
 1. Title: a short description of the task, to tell the difference between 2 tasks
 2. Model: which model you want to test
@@ -12,17 +12,24 @@ To create a task, we need to provide these information:
     2. Probability: go through transitions in a probability defined in the model
     3. All places (state machine only): try to go through transitions that can cover all places as quick as possible
     4. All transitions (state machine only): try to go through all transitions as quick as possible
-3. Reducer: when a bug is captured, how to reduce the reproduce steps
+    5. Replay: Test regression
+4. Meta Data: additional information to generator
+    1. Max path length: how many steps max (for random and probability generators)
+    2. Transition coverage (for random generator)
+    3. Place coverage (for random generator)
+    4. Bug (for replay generator)
+5. Reducer: when a bug is captured, how to reduce the reproduce steps
     1. Random: choose 2 random places in the reproduce path, replace the steps between them by the shortest path, then try to reproduce again, then repeat
     2. Loop: choose 2 places in the reproduce path that are exactly the same, remove all steps between them, then try to reproduce again, then repeat
-    3. Binary: divide the reproduce path by 2, replace the steps between the first place and the place at the middle by the shortest path, then try to reproduce, then do again with the steps between the middle place and the last place, then repeat, but this time divide by 4
+    3. Split: divide the reproduce path by 2, 3, 4 etc parts, loop through each part, replace the steps between each part by the shortest path, then try to reproduce
+6. Capture Screenshots: Should we capture screenshots for the bug we found (for testing UI only)
 
 ## Bug
 
 Anything that prevent the **Generator** to complete walking through the model can be captured and reported as a bug.
 When a bug is found, we can see these information:
 
-![bug](./images/getting-started/4.png)
+![bug](./images/getting-started/bugs.png)
 
 1. Title: you can change the default title of the bug, so that it can tell what is the real problem
 2. Status: can be

@@ -1,10 +1,18 @@
 Follow these steps to become familiar with Model Based Testing Bundle:
 
-1. Go to http://localhost:82
-2. Login with admin/admin or user/user (You can register new user) ![login](./images/getting-started/1.png)
-3. Go to [Tasks](http://localhost:82/#/tasks) and click [Create](http://localhost:82/#/tasks/create)
-4. Fill information to create a task ![create task](./images/getting-started/2.png)
-5. Go to [Tasks](http://localhost:82/#/tasks) and wait for the task to be completed ![in progress](./images/getting-started/3.png)
-6. When the task is completed, if a bug is found, it will be displayed in [Bugs](http://localhost:82/#/bugs) ![bug](./images/getting-started/4.png)
-7. Currently there are only 3 models to choose when creating a task. To know how to create your own model (to test your own business logic), please go to [Intermediate](./Intermediate.md) ![models](./images/getting-started/5.png)
-8. There is a dashboard for you to see the overall of the system ![dashboard](./images/getting-started/6.png)
+1. Go to http://localhost:82 ![login](./images/getting-started/login.png)
+2. Login with:
+    1. admin/admin
+    2. user/user
+    3. register new user
+3. Go to http://localhost:82/#/tasks
+4. We can:
+    1. [Create a task](http://localhost:82/#/tasks/create) ![create](./images/getting-started/create.png)
+    1. [Create bulk tasks](http://localhost:82/#/tasks/bulk-create) ![create](./images/getting-started/bulk-create.png)
+    1. [Create bulk replays](http://localhost:82/#/tasks/bulk-replay) ![create](./images/getting-started/bulk-replay.png)
+5. Go to http://localhost:82/#/tasks
+6. Wait for the task to be completed ![tasks](./images/getting-started/tasks.png)
+7. Bug will be displayed in http://localhost:82/#/bugs ![bugs](./images/getting-started/bugs.png)
+8. To view supported models, go to http://localhost:82/#/models ![models](./images/getting-started/models.png)
+9. To know how to create your own model (to test your own business logic), please go to [Intermediate](./Intermediate.md)
+10. Go to [dashboard](http://localhost:82/#/) to see status ![dashboard](./images/getting-started/dashboard.png)
