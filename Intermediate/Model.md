@@ -1,6 +1,6 @@
 A model is a yaml file that describe your business logic
 Here are some example models:
-![models](./images/getting-started/5.png)
+![models](../images/getting-started/models.png)
 
 These information are needed when defining a model:
 
