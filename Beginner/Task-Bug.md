@@ -3,7 +3,7 @@
 To test a model (or a business logic), all you need to do is create a task.
 To create a task, we need to provide these information:
 
-![create task](../images/getting-started/tasks.png)
+![create task](images/getting-started/tasks.png)
 
 1. Title: a short description of the task, to tell the difference between 2 tasks
 2. Model: which model you want to test
@@ -29,7 +29,7 @@ To create a task, we need to provide these information:
 Anything that prevent the **Generator** to complete walking through the model can be captured and reported as a bug.
 When a bug is found, we can see these information:
 
-![bug](../images/getting-started/bugs.png)
+![bug](images/getting-started/bugs.png)
 
 1. Title: you can change the default title of the bug, so that it can tell what is the real problem
 2. Status: can be

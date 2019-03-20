@@ -1,10 +1,10 @@
 ## Terminologies
 
 * Worflow-Net: contains workflow and state machine, is a sub-class of Petri-Net
-* And-Split: ![and-split](../images/workflow-state-machine/and-split.png)
-* And-Join: ![and-join](../images/workflow-state-machine/and-join.png)
-* Or-Split: ![or-split](../images/workflow-state-machine/or-split.png)
-* Or-Join: ![or-join](../images/workflow-state-machine/or-join.png)
+* And-Split: ![and-split](images/workflow-state-machine/and-split.png)
+* And-Join: ![and-join](images/workflow-state-machine/and-join.png)
+* Or-Split: ![or-split](images/workflow-state-machine/or-split.png)
+* Or-Join: ![or-join](images/workflow-state-machine/or-join.png)
 
 ## Workflow
 
