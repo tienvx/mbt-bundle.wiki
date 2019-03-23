@@ -37,3 +37,7 @@ To report a bug to external service (e.g. Slack, Gmail), we have to do 2 things:
 Enjoy:
 1. ![slack](images/report-bug/slack.png)
 2. ![gmail](images/report-bug/gmail.png)
+
+Notes:
+1. If you don't know how to get smtp information for gmail, check it out [here](https://support.teamgate.com/hc/en-us/articles/115002064229-How-to-set-up-Outgoing-SMTP-email-settings-while-using-2-step-verification-in-Gmail-)
+2. If you don't know how to get slack api token, check it out [here](https://get.slack.help/hc/en-us/articles/215770388-Create-and-regenerate-API-tokens)
