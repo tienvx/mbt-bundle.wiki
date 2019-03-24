@@ -41,3 +41,6 @@ Enjoy:
 Notes:
 1. If you don't know how to get smtp information for gmail, check it out [here](https://support.teamgate.com/hc/en-us/articles/115002064229-How-to-set-up-Outgoing-SMTP-email-settings-while-using-2-step-verification-in-Gmail-)
 2. If you don't know how to get slack api token, check it out [here](https://get.slack.help/hc/en-us/articles/215770388-Create-and-regenerate-API-tokens)
+3. If you want to verify the bug before report it:
+    1. Don't toggle 'Report Bug' on while creating tasks
+    2. Once you done verify the bug, use report bulk action ![report bulk action](images/report-bug/report-action.png)
