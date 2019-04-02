@@ -5,7 +5,7 @@
 $ docker swarm init
 $ docker-machine create worker-node
 $ docker swarm join-token worker
-$ env MBT_VERSION=v1.5.1 docker stack deploy --compose-file docker-compose.yml mbt
+$ env MBT_VERSION=v1.5.1 docker stack deploy -c docker-compose.yml mbt
 $ docker service scale mbt_worker=4
 ```
 
@@ -37,4 +37,26 @@ $ docker swarm leave --force
 
 ## Kubernetes
 
-TBD
+```
+$ env MBT_VERSION=v1.5.1 docker stack deploy --orchestrator=kubernetes -c docker-compose.yml mbt
+```
+
+Note: We need to install compose-on-kubernetes first
+http://collabnix.com/a-first-look-at-compose-on-kubernetes-for-minikube/
+
+Useful commands:
+```
+$ minikube start
+$ minikube status
+$ kubectl get nodes
+$ kubectl create namespace compose
+$ kubectl -n kube-system create serviceaccount tiller
+$ kubectl -n kube-system create clusterrolebinding tiller --clusterrole cluster-admin --serviceaccount kube-system:tiller
+$ helm init --service-account tiller
+$ helm version
+$ helm install --name etcd-operator stable/etcd-operator --namespace compose
+$ kubectl api-versions| grep compose
+$ minikube service list
+$ docker stack ls --orchestrator=kubernetes
+$ kubectl get po
+```
