@@ -62,6 +62,7 @@ $ kubectl describe pod podname
 $ kubectl get deployment
 $ kubectl get pods
 $ kubectl get services
+$ docker stack rm mbt --orchestrator=kubernetes
 ```
 
 Here is how to install kubectl, minikube, helm, compose-on-kubernetes:
