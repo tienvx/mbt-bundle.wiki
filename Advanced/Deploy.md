@@ -58,6 +58,22 @@ $ helm install --name etcd-operator stable/etcd-operator --namespace compose
 $ kubectl api-versions| grep compose
 $ minikube service list
 $ docker stack ls --orchestrator=kubernetes
-$ kubectl get po
 $ kubectl describe pod podname
+$ kubectl get deployment
+$ kubectl get pods
+$ kubectl get services
+```
+
+Here is how to install kubectl, minikube, helm, compose-on-kubernetes:
+```
+$ sudo snap install kubectl --classic
+
+$ curl -Lo minikube https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64 ; chmod +x minikube ; sudo cp minikube /usr/local/bin ; rm minikube
+$ minikube start
+
+$ sudo snap install helm --classic
+
+$ wget https://github.com/docker/compose-on-kubernetes/releases/download/v0.4.21/installer-linux
+$ chmod a+x installer-linux
+$ ./installer-linux -namespace=compose -etcd-servers=http://compose-etcd-client:2379 -tag=v0.4.21
 ```
