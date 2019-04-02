@@ -59,4 +59,5 @@ $ kubectl api-versions| grep compose
 $ minikube service list
 $ docker stack ls --orchestrator=kubernetes
 $ kubectl get po
+$ kubectl describe pod podname
 ```
