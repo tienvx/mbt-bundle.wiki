@@ -23,6 +23,7 @@ To create a task, we need to provide these information:
     2. Loop: choose 2 places in the reproduce path that are exactly the same, remove all steps between them, then try to reproduce again, then repeat
     3. Split: divide the reproduce path by 2, 3, 4 etc parts, loop through each part, replace the steps between each part by the shortest path, then try to reproduce
 6. Capture Screenshots: Should we capture screenshots for the bug we found (for testing UI only)
+7. Report Bug: Should we report bug to external places (e.g. email, slack)
 
 ## Bug
 

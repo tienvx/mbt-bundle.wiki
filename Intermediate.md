@@ -8,4 +8,5 @@ For people who want to write your own models
 6. [Default Users](Default-Users)
 7. [Generator](Generator)
 7. [Path Reducer](Path-Reducer)
-8. [Report Bug](Report-Bug)
+8. [Test Model](Test-Model)
+9. [Report Bug](Report-Bug)
