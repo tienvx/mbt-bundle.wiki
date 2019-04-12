@@ -49,6 +49,7 @@ Useful commands:
 ```
 $ minikube start
 $ minikube status
+$ minikube delete
 $ kubectl get nodes
 $ kubectl create namespace compose
 $ kubectl -n kube-system create serviceaccount tiller

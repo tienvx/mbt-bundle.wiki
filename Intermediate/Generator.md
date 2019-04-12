@@ -10,5 +10,5 @@ Currently there are 4 built-in generators:
 
 To create your own generator, run this command
 ```
-$ docker exec -it mbt-examples_api_1 bin/console make:generator all_places_and_transitions AllPlacesAndTransitions
+$ tests/app/bin/console make:generator name ClassName
 ```

@@ -9,5 +9,5 @@ Currently there are 3 built-in path reducers:
 
 To create your own path reducer, run this command
 ```
-$ docker exec -it mbt-examples_api_1 bin/console make:reducer test Test
+$ tests/app/bin/console make:reducer name ClassName
 ```
