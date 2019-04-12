@@ -3,9 +3,10 @@
 ### On manager node
 ```
 $ docker swarm init
+$ # docker swarm init --advertise-addr vboxnet0
 $ docker-machine create worker-node
 $ docker swarm join-token worker
-$ env MBT_VERSION=v1.5.1 docker stack deploy -c docker-compose.yml mbt
+$ env MBT_VERSION=v1.6.0 docker stack deploy -c docker-compose.yml mbt
 $ docker service scale mbt_worker=4
 ```
 
@@ -38,7 +39,7 @@ $ docker swarm leave --force
 ## Kubernetes
 
 ```
-$ env MBT_VERSION=v1.5.1 docker stack deploy --orchestrator=kubernetes -c docker-compose.yml mbt
+$ env MBT_VERSION=v1.6.0 docker stack deploy --orchestrator=kubernetes -c docker-compose.yml mbt
 ```
 
 Note: We need to install compose-on-kubernetes first
@@ -68,6 +69,8 @@ $ docker stack rm mbt --orchestrator=kubernetes
 Here is how to install kubectl, minikube, helm, compose-on-kubernetes:
 ```
 $ sudo snap install kubectl --classic
+$ sudo snap install kubeadm --classic
+$ sudo snap install kubelet --classic
 
 $ curl -Lo minikube https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64 ; chmod +x minikube ; sudo cp minikube /usr/local/bin ; rm minikube
 $ minikube start
@@ -76,5 +79,6 @@ $ sudo snap install helm --classic
 
 $ wget https://github.com/docker/compose-on-kubernetes/releases/download/v0.4.21/installer-linux
 $ chmod a+x installer-linux
+$ ./installer-linux -namespace=compose -uninstall
 $ ./installer-linux -namespace=compose -etcd-servers=http://compose-etcd-client:2379 -tag=v0.4.21
 ```
