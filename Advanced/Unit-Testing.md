@@ -13,6 +13,7 @@ curl 'http://localhost/mbt-api/bulk-create-tags' -H 'Content-Type: application/j
 ```
 
 ### Notes
-1. You may need to extend this docker image tienvx/mbt-unit, add more libraries to allow to send bug reports to where you want
+1. The docker image tienvx/mbt-unit only support slack reporter, you may want to extend it, add more libraries to allow
+to send bug reports to where you want
 2. The runner only have 1 worker, so this work best if your service have small number of models. If your unit test cases
 run very slow, try split your code with related models into a new service.
