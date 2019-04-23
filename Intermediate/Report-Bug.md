@@ -1,3 +1,5 @@
+> [Home](Home) / [Intermediate](Intermediate) / Report-Bug
+
 To report a bug to external service (e.g. Slack, Gmail), we have to do 2 things:
 
 1. Configure services we want to report the bug. There are 3 places to do so:

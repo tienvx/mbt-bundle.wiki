@@ -1,3 +1,5 @@
+> [Home](Home) / [Advanced](Advanced) / CI
+
 We support 3 endpoints so that we can integrate it with CI:
 
 1. Create bulk tasks for all models

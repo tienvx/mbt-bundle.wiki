@@ -1,3 +1,5 @@
+> [Home](Home) / [Intermediate](Intermediate) / Path-Reducer
+
 A path reducer will help reducing the reproduce steps of the bug.
 
 Currently there are 3 built-in path reducers:

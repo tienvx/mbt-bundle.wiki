@@ -1,3 +1,5 @@
+> [Home](Home) / [Intermediate](Intermediate) / Debug
+
 ## Debug Api
 
 1. Apply this [patch](resources/debug.patch)

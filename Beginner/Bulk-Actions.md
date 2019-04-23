@@ -1,3 +1,5 @@
+> [Home](Home) / [Beginner](Beginner) / Bulk-Actions
+
 There are 4 bulk actions:
 
 1. Create bulk tasks action ![bulk-create](images/getting-started/bulk-create.png)

@@ -1,3 +1,5 @@
+> [Home](Home) / [Beginner](Beginner) / Tips-Tricks
+
 Tips and tricks
 
 1. Try to split into small models

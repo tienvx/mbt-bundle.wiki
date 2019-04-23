@@ -1,3 +1,5 @@
+> [Home](Home) / [Intermediate](Intermediate) / Weight-Probability
+
 ## Weight
 
 How much effort to do a transition

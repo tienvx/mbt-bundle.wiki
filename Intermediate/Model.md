@@ -1,3 +1,5 @@
+> [Home](Home) / [Intermediate](Intermediate) / Model
+
 A model is a yaml file that describe your business logic
 Here are some example models:
 ![models](images/getting-started/models.png)

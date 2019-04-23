@@ -1,3 +1,5 @@
+> [Home](Home) / [Intro](Intro) / What-Is-MBT
+
 What is Model Based Testing?
 
 1. In traditional automation testing, we write test case. We must think about how many test cases are enough to cover
