@@ -21,5 +21,6 @@ Introduce to MBTBundle
     1. The first commit was on 14 Oct 2017
     2. The tool reach version 1.0 in Feb 2019
     2. The tool reach version 1.2 in Mar 2019 (ready to test)
+    2. The tool reach version 1.6 in Apr 2019 (ready for production use)
 6. Where
-    1. In theory, it can be used to test any platform (browser, api, mobile, desktop), anything that can be connect by PHP
+    1. It can be used to test any platform (browser, api, mobile, desktop)
