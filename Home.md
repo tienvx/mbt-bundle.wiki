@@ -1,6 +1,6 @@
 # MBT Bundle Documentation
 
-1. [Intro](Intro)
-2. [Beginner](Beginner)
-3. [Intermediate](Intermediate)
-4. [Advanced](Advanced)
+* [Intro](Intro)
+* [Beginner](Beginner)
+* [Intermediate](Intermediate)
+* [Advanced](Advanced)
