@@ -1,4 +1,4 @@
-![MBT Bundle](images/logo.png)
+![MBT Bundle](images/sidebar/logo.png)
 
   * [Home](./Home)
   * [Intro](./Intro)

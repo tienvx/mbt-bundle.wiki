@@ -2,7 +2,7 @@
 
 ## Unit Testing
 
-![testing pyramid](https://upload.wikimedia.org/wikipedia/commons/6/64/Testing_Pyramid.svg)
+![testing pyramid](images/unit-testing/pyramid.png)
 
 In testing pyramid, MBT-Bundle work best with E2E and Integration testing. What if I want to apply MBT-Bundle to unit testing?
 Although we do not recommend you to do so, but there is a way to do it:
