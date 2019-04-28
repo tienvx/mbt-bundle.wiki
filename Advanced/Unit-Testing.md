@@ -1,6 +1,6 @@
 > [Home](Home) / [Advanced](Advanced) / Unit-Testing
 
-## Unit Testing
+## Set up
 
 ![testing pyramid](images/unit-testing/pyramid.png)
 
@@ -14,7 +14,7 @@ Although we do not recommend you to do so, but there is a way to do it:
 curl 'http://localhost/mbt-api/bulk-create-tags' -H 'Content-Type: application/json' -H 'Authorization: Bearer [TOKEN]' --data '{"title":"Bulk Tasks By Model's Tags","tags":["shopping cart","checkout","product"],"generator":"random","metaData":{"maxPathLength":300,"transitionCoverage":100,"placeCoverage":100},"reducer":"loop","takeScreenshots":true,"reportBug":true}'
 ```
 
-### Notes
+## Notes
 1. The docker image tienvx/mbt-unit only support slack reporter, you may want to extend it, add more libraries to allow
 to send bug reports to where you want
 2. The runner only have 1 worker, so this work best if your service have small number of models. If your unit test cases
