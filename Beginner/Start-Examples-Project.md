@@ -13,4 +13,5 @@ $ cd mbt-examples
 $ docker-compose up --scale worker=4
 $ # Then open terminal, run these commands once:
 $ bash install.sh
+$ # If you are asked for passphrase, type '1234' 4 times
 ```
