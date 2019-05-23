@@ -23,6 +23,7 @@
     * [Path Reducer](Path-Reducer)
     * [Test Model](Test-Model)
     * [Report Bug](Report-Bug)
+    * [Example](Example)
   * [Advanced](./Advanced)
     * [Deploy](Deploy)
     * [CI Integration](CI)
