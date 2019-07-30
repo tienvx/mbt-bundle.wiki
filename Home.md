@@ -1,6 +1,3 @@
 # MBT Bundle Documentation
 
-* [Intro](Intro)
-* [Beginner](Beginner)
-* [Intermediate](Intermediate)
-* [Advanced](Advanced)
+See https://mbtbundle.gitbook.io/docs/
